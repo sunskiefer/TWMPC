@@ -1,0 +1,9 @@
+TWMPC is a port of TRAUNWERK. The instrument, its sound, its art and look are the work of Christoph Campregher (trockenmoos).
+The port to MPC OS is by L'Cronx. The whole is under the GNU AGPL-3.0 (LICENSE).
+
+TRAUNWERK 1.0.0 (upstream/)      Christoph Campregher, trockenmoos       AGPL-3.0   https://github.com/trockenmoos-droid/traunwerk
+JUCE 8.0.15                      Raw Material Software                   AGPL-3.0 option; with FLAC, Ogg Vorbis (Xiph.Org, BSD)
+mpc-vst-plugins wrapper, tools   sd88me and contributors                 MIT        https://github.com/open-mpc/mpc-vst-plugins
+MPC Screen Overlay Framework     L'Cronx                                 AGPL-3.0 in this project
+stb_image, stb_truetype          Sean Barrett                            public domain / MIT
+Liberation Sans                  Red Hat, Google                         SIL Open Font License 1.1 (data/fonts)

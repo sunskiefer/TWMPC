@@ -1,0 +1,20 @@
+{
+ "name": "TWMPC",
+ "vendor": "L'Cronx",
+ "uid": "LcTW",
+ "version": 101,
+ "so": "twmpc.so",
+ "params": "params.json",
+ "layout": "layout.conf",
+ "skin_post": "tools/skin_post.py",
+ "tile": "layout/tile.png",
+ "programs": {
+  "param": "preset"
+ },
+ "defines": {
+  "SAMPLE_ACCURATE": 1,
+  "HAS_SONG_POS": 1,
+  "PARAM_TEXT_MAX": 48,
+  "MODULE_SUBDIR": "\"data\""
+ }
+}

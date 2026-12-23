@@ -1,0 +1,45 @@
+/* the pages as the ARM code draws them, and touches as the screen thread passes them on (run under qemu) */
+#include "../src/inst.h"
+extern "C" {
+#include "engine.h"
+}
+#include <unistd.h>
+#include <cmath>
+extern "C" void screen_start (void) {} extern "C" void screen_stop (void) {}
+static const mpc_engine_t* E; static Inst* s; static double T = 1000; static int pg = 0; static tw_rect R[64]; static std::string out; static int fails = 0; static long area = 0, frames = 0;
+static void ok (bool c, const char* w) { printf ("%s  %s\n", c ? "PASS" : "FAIL", w); if (! c) ++fails; }
+static void run (double sec, bool ui = true) { int16_t b[256]; static double ppq = 0; for (int i = 0; i < (int) (sec * 44100 / 128); ++i) { E->song_pos (s, ppq, 104, 1, 128); E->render (s, b, 128); ppq += 128 * 104 / 60.0 / 44100; T += 128 / 44.1; if (ui && i % 11 == 0) { const int n = tw_ui_frame (s->id, pg, T, 0, R, 64); ++frames; for (int k = 0; k < n; ++k) area += (long) R[k].w * R[k].h; } } }
+static void tick (int n = 3) { for (int i = 0; i < n; ++i) { usleep (60000); T += 40; tw_ui_frame (s->id, pg, T, 0, R, 64); } }
+static void shot (const char* n) { std::vector<uint32_t> inc (tw_ui_px(), tw_ui_px() + PAGE_W * PAGE_H); FILE* f = fopen ((out + "/" + n + ".ppm").c_str(), "wb"); fprintf (f, "P6\n%d %d\n255\n", PAGE_W, PAGE_H); for (auto v : inc) { fputc (v >> 16, f); fputc (v >> 8, f); fputc (v, f); } fclose (f); }
+/* what was drawn piece by piece must equal the page drawn whole */
+static int same() { tw_ui_frame (s->id, pg, T, 0, R, 64); std::vector<uint32_t> inc (tw_ui_px(), tw_ui_px() + PAGE_W * PAGE_H); tw_ui_frame (s->id, pg, T, 1, R, 64); int d = 0, x0 = 9999, y0 = 9999; for (int i = 0; i < PAGE_W * PAGE_H; ++i) { const uint32_t a = inc[(size_t) i], b = tw_ui_px()[i]; int m = 0; for (int k = 0; k < 24; k += 8) m = std::max (m, std::abs ((int) (a >> k & 255) - (int) (b >> k & 255))); if (m > 24) { ++d; x0 = std::min (x0, i % PAGE_W); y0 = std::min (y0, i / PAGE_W); } } if (d) printf ("  page %d: %d pixels differ, from %d,%d\n", pg, d, x0, y0); return d; }
+static void tap (float x, float y) { tw_ui_finger (0, 0, x, y); tick (1); tw_ui_finger (0, 2, x, y); tick (3); }
+static void page (int p) { pg = p; tick (2); }
+int main (int, char** v)
+{
+    out = v[2]; E = mpc_engine(); s = (Inst*) E->create (v[1]); static const char* const N[] { "1-pattern", "2-body", "3-strike", "4-avalanche", "5-mycelium", "6-compost", "7-imprint", "8-breadcrumbs", "9-traun-falls", "10-master" };
+    E->set_param (s, "preset", "9"); usleep (300000); run (4, false);
+    int bad = 0; for (pg = 0; pg < 10; ++pg) { area = frames = 0; run (2.3); shot (N[pg]); printf ("  %-14s %4.1f%% of the page redrawn per picture\n", N[pg], 100.0 * area / frames / (PAGE_W * PAGE_H)); bad += same() > 60; } ok (! bad, "what is drawn piece by piece equals the whole page");
+    page (0); const int a0 = s->proc.getStep (2, 1); tap (305 + 61 + 20, 70 + 30 + 65 * 2 + 20); ok (s->proc.getStep (2, 1) == (a0 + 1) % 3, "a tap on a step");
+    tap (875, 34); tap (305 + 61 * 3 + 20, 70 + 30 + 20); ok (s->proc.getStep (0, 3) == 2, "ACCENT writes accents"); tap (1040, 34); tap (305 + 61 * 9 + 20, 70 + 30 + 20); ok (s->proc.getLength (0) == 10, "LENGTH"); tap (1190, 34); tap (600, 70 + 30 + 65 * 3 + 20); int left = 0; for (int i = 0; i < 16; ++i) left += s->proc.getStep (3, i); ok (! left, "CLEAR"); tap (728, 34);
+    tap (8 + 176, 70 + 30 + 65 + 20); ok (s->proc.isMuted (1), "M mutes"); tap (8 + 268, 70 + 30 + 65 + 20); ok (s->proc.isLocked (1), "the lock locks"); tap (60, 70 + 30 + 65 * 4 + 20); ok (s->proc.selectedVoice == 4, "a name selects the voice"); shot ("1-pattern-edited"); same();
+    page (1); tap (90, 30); ok (s->proc.selectedVoice == 0, "voices on BODY");
+    tap (1150, 190); ok (s->br.mode == Browser::Sample && s->view == 1, "SAMPLE opens the list"); tick (4); shot ("browser-drives"); ok (s->br.list.size() == 2, "the drives are listed");
+    tap (300, 100); tick (4); ok (s->br.path.size() == 1, "into a drive"); tap (300, 100); tick (4); ok (s->br.path.size() == 2 && s->br.list.size() > 8, "into a folder"); shot ("browser-folder"); 
+    char b[256]; for (int i = 0; i < 9; ++i) { E->get_param (s, "wheel", b, 256); char c[32]; snprintf (c, 32, "%g", atof (b) + 1); E->set_param (s, "wheel", c); tick (1); } ok (s->br.sel == 9 && s->br.top > 0, "the data wheel scrolls");
+    E->get_param (s, "sel_pitch", b, 256); { char c[32]; snprintf (c, 32, "%g", atof (b) + .01); E->set_param (s, "sel_pitch", c); tick (2); } ok (s->br.sel == 10, "so does a Q-Link, without moving its knob");
+    tw_ui_finger (0, 0, 300, 500); tw_ui_finger (0, 1, 300, 300); tick (1); tw_ui_finger (0, 2, 300, 300); tick (1); ok (s->br.path.size() == 2 && s->br.top > 3.5f, "a drag scrolls and opens nothing");
+    tw_ui_finger (0, 0, 1140, 230); usleep (300000); { int16_t o[256]; double q = 0; s->clock.playing = false; for (int i = 0; i < 80; ++i) { E->render (s, o, 128); } for (int i = 0; i < 80; ++i) { E->render (s, o, 128); for (short z : o) q = std::max (q, std::abs (z / 32768.0)); } ok (q > .05, "HEAR plays while held"); } tw_ui_finger (0, 2, 1140, 230); tick (1); ok (! s->clipOn, "and stops when let go");
+    tap (1140, 120); tick (4); ok (s->br.path.size() == 1 && s->br.list[(size_t) s->br.sel].name == "Drums", "UP goes back, onto the folder it came from"); tap (485, 34); tick (4); ok (s->br.path.empty(), "the path's DRIVES goes to the top");
+    tap (300, 100); tick (3); tap (300, 100); tick (3); tap (300, 100 + 68); tap (1140, 340); tick (6); ok (s->br.mode == Browser::None && s->proc.getVoiceSourceName (0).isNotEmpty(), "LOAD puts the sound in the voice"); shot ("2-body-sample"); tap (1150, 190); tick (3); ok (s->br.path.size() == 2, "the voice remembers its folder"); tap (1140, 570); ok (s->br.mode == Browser::None, "CLOSE");
+    for (const char* n : { "t.flac", "t.ogg", "t.mp3", "t.aif" }) { ok (s->proc.loadVoiceSample (1, juce::File (juce::String (getenv ("TWMPC_TEST_DRIVES")) + "/ssd/Formats/" + n)), n); }
+    page (6); tap (300, 120); tick (3); tap (300, 100 + 68); tick (3); tap (300, 100 + 68); tick (3); shot ("browser-imprint"); { std::lock_guard<std::mutex> l (s->br.mx); for (size_t i = 0; i < s->br.list.size(); ++i) if (s->br.list[i].name.find ("loop") != std::string::npos) s->br.sel = (int) i; } tap (1140, 340); usleep (3000000); tick (6); printf ("  imprint: %s, %s, message '%s'\n", s->proc.getAbdruckName().toRawUTF8(), s->proc.getAbdruckInfo().toRawUTF8(), s->getMsg().c_str()); ok (s->proc.getAbdruckName().isNotEmpty(), "IMPRINT takes kit, groove and pattern"); shot ("7-imprint-loaded");
+    page (4); { const int before = s->proc.getMyzel (0, 1) > 0; tap (369, 102); tap (513, 162); ok ((s->proc.getMyzel (0, 1) > 0) != before, "MYCELIUM: two taps make a thread"); }
+    page (7); tap (400, 130); tap (400, 130); tap (750, 260); tap (400, 130); tick (4); ok (s->proc.getTrailSize() == 4, "ROLL leaves crumbs"); tw_ui_finger (0, 0, 640, 480); tick (3); ok (std::abs (s->proc.getTrailPos() - 1.5f) < .1f, "the trail morphs"); tw_ui_finger (0, 2, 640, 480); shot ("8-breadcrumbs-rolled"); ok (same() < 60, "still drawn right");
+    page (8); { const bool o = s->proc.isTraunfallOn(); tap (140, 130); ok (s->proc.isTraunfallOn() != o, "TRAUN FALLS switches"); tap (140, 130); }
+    page (9); tap (300, 340); tick (5); ok (s->getPresetName() == "KIT 001", "SAVE makes a kit"); shot ("10-master-saved"); tap (60, 264); tick (12); printf ("  now: %s\n", s->getPresetName().c_str()); ok (s->getPresetName() == "Hollow Log", "< steps back into the bank"); tap (300, 264); tick (3); tap (500, 34); tick (3); shot ("browser-presets"); tap (300, 100 + 68 * 2); tick (3); tap (300, 100); tap (1140, 340); tick (20); ok (s->getPresetName() == "KIT 001" && s->proc.getAbdruckName().isNotEmpty(), "a saved kit loads with its sounds");
+    tap (300, 264); tick (3); { std::lock_guard<std::mutex> l (s->br.mx); printf ("  presets reopen at: %s\n", s->br.path.empty() ? "top" : s->br.path[0].c_str()); } tap (1140, 450); tap (1140, 450); tick (4); ok (s->br.list.empty() && s->userList().empty(), "DELETE asks once, then deletes"); tap (1140, 570);
+    std::string st; { E->get_param (s, "state_size", b, 256); st.resize ((size_t) atol (b) + 1); E->get_param (s, "state", &st[0], (int) st.size()); } printf ("  project state with a whole kit of sounds: %.1f MB\n", (double) st.size() / 1e6);
+    auto* s2 = (Inst*) E->create (v[1]); E->set_param (s2, "state", st.c_str()); bool sm = true; for (int i = 0; i < 8; ++i) { auto a = s->proc.engine.getSource (i), c = s2->proc.engine.getSource (i); sm = sm && a->data.getNumSamples() == c->data.getNumSamples() && std::abs (a->data.getSample (0, a->data.getNumSamples() / 3) - c->data.getSample (0, a->data.getNumSamples() / 3)) < 1e-5f; } ok (sm, "the sounds travel in the project");
+    tw_ui_frame (s2->id, 1, T, 0, R, 64); ok (s2->uiPage == 1 && s->uiPage == -1, "each track shows its own page"); E->destroy (s2); tick (1); E->destroy (s); printf ("%s\n", fails ? "FAILED" : "ALL PASS"); return fails;
+}

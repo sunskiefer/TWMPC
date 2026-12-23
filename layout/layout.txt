@@ -1,0 +1,115 @@
+# TWMPC: where every control sits on its page: id x,y,w,h in page pixels (1280 x 628). The mock-up's "Copy layout" makes this text.
+[PATTERN]
+preset_prev 8,6,64,56
+preset 78,6,348,56
+preset_next 432,6,64,56
+play 498,6,118,56
+tool_step 668,6,122,56
+tool_accent 796,6,158,56
+tool_length 960,6,158,56
+tool_clear 1124,6,148,56
+grid 8,70,1266,554
+
+[BODY]
+voices 8,6,1264,62
+grains 10,78,1010,248
+source 1034,78,236,60
+sample 1034,146,236,84
+builtin 1034,240,236,84
+knob_pitch 10,338,206,282
+knob_decay 221,338,206,282
+knob_density 432,338,206,282
+knob_grain 643,338,206,282
+knob_spray 854,338,206,282
+knob_scan 1065,338,206,282
+
+[STRIKE]
+voices 8,6,1264,62
+grains 10,78,1010,248
+source 1034,78,236,60
+sample 1034,146,236,84
+builtin 1034,240,236,84
+knob_attack 10,338,206,282
+knob_bite 221,338,206,282
+knob_tone 432,338,206,282
+knob_wear 643,338,206,282
+knob_level 854,338,206,282
+knob_pan 1065,338,206,282
+
+[AVALANCHE]
+panel_avalanche 6,6,1268,616
+knob_feed 24,70,300,320
+knob_thresh 334,70,300,320
+knob_spur 644,70,300,320
+knob_ghost 954,70,300,320
+danger 36,412,300,40
+warn 36,460,460,80
+last 36,558,560,44
+avalanche_go 760,450,490,130
+
+[MYCELIUM]
+panel_mycelium 6,6,1268,616
+network 24,58,690,510
+hint 24,574,690,40
+knob_myzel 800,66,380,330
+div_0 730,414,100,76
+div_1 835,414,100,76
+div_2 940,414,100,76
+div_3 1045,414,100,76
+div_4 1150,414,100,76
+cut 730,506,520,88
+
+[COMPOST]
+panel_compost 6,6,630,616
+ring 20,70,320,360
+knob_kompost 346,70,280,340
+fresh 36,470,570,110
+panel_weathering 644,6,630,616
+wear 664,76,320,510
+knob_recover 990,70,270,340
+
+[IMPRINT]
+panel_imprint 6,6,1268,616
+load 28,72,660,100
+imprint_name 30,190,660,44
+imprint_info 30,238,660,40
+groove_ticks 28,330,660,210
+knob_groove 710,120,270,380
+knob_swing 990,120,270,380
+
+[BREADCRUMBS]
+panel_breadcrumbs 6,6,1268,616
+roll 28,72,860,130
+target_pattern 28,222,280,90
+target_sound 318,222,280,90
+target_all 608,222,280,90
+knob_rndAmt 920,84,330,336
+trail 20,420,1240,120
+crumbs 20,556,1240,44
+
+[TRAUN FALLS]
+panel_tf 6,6,1268,616
+tf_on 24,70,236,130
+time 24,212,236,44
+knob_tfWarp 262,24,226,310
+knob_tfStutter 488,24,236,310
+knob_tfShuffle 724,24,294,310
+knob_tfFray 1018,24,250,310
+warp 20,366,1240,240
+
+[MASTER]
+logo 28,14,640,76
+credit 30,90,900,40
+port 30,128,700,40
+preset_l 30,192,200,40
+preset_prev 28,238,64,56
+preset 98,238,440,56
+preset_next 544,238,64,56
+preset_save 28,306,580,66
+play2 28,404,190,90
+host 240,404,300,90
+bpm_t 30,512,250,50
+bpm 240,512,368,60
+panel_master 644,184,630,438
+knob_drive 664,240,290,370
+knob_master 964,240,290,370

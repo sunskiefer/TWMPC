@@ -1,0 +1,618 @@
+[
+{
+"page": "PATTERN",
+"id": "preset_prev",
+"t": "tile",
+"l": "<"
+},
+{
+"page": "PATTERN",
+"id": "preset",
+"t": "tile",
+"z": 28
+},
+{
+"page": "PATTERN",
+"id": "preset_next",
+"t": "tile",
+"l": ">"
+},
+{
+"page": "PATTERN",
+"id": "play",
+"t": "tile",
+"z": 28,
+"l": "PLAY"
+},
+{
+"page": "PATTERN",
+"id": "tool_step",
+"t": "tile",
+"z": 28,
+"l": "STEP"
+},
+{
+"page": "PATTERN",
+"id": "tool_accent",
+"t": "tile",
+"z": 28,
+"l": "ACCENT"
+},
+{
+"page": "PATTERN",
+"id": "tool_length",
+"t": "tile",
+"z": 28,
+"l": "LENGTH"
+},
+{
+"page": "PATTERN",
+"id": "tool_clear",
+"t": "tile",
+"z": 28,
+"l": "CLEAR"
+},
+{
+"page": "PATTERN",
+"id": "grid",
+"t": "grid"
+},
+{
+"page": "BODY",
+"id": "voices",
+"t": "voices"
+},
+{
+"page": "BODY",
+"id": "grains",
+"t": "cloud"
+},
+{
+"page": "BODY",
+"id": "source",
+"t": "text",
+"z": 28
+},
+{
+"page": "BODY",
+"id": "sample",
+"t": "tile",
+"l": "SAMPLE"
+},
+{
+"page": "BODY",
+"id": "builtin",
+"t": "tile",
+"l": "BUILT-IN"
+},
+{
+"page": "BODY",
+"id": "knob_pitch",
+"t": "knob",
+"prm": "*pitch",
+"l": "PITCH"
+},
+{
+"page": "BODY",
+"id": "knob_decay",
+"t": "knob",
+"prm": "*decay",
+"l": "DECAY"
+},
+{
+"page": "BODY",
+"id": "knob_density",
+"t": "knob",
+"prm": "*density",
+"l": "DENSITY"
+},
+{
+"page": "BODY",
+"id": "knob_grain",
+"t": "knob",
+"prm": "*grain",
+"l": "GRAIN"
+},
+{
+"page": "BODY",
+"id": "knob_spray",
+"t": "knob",
+"prm": "*spray",
+"l": "SPRAY"
+},
+{
+"page": "BODY",
+"id": "knob_scan",
+"t": "knob",
+"prm": "*scan",
+"l": "SCAN"
+},
+{
+"page": "STRIKE",
+"id": "voices",
+"t": "voices"
+},
+{
+"page": "STRIKE",
+"id": "grains",
+"t": "cloud"
+},
+{
+"page": "STRIKE",
+"id": "source",
+"t": "text",
+"z": 28
+},
+{
+"page": "STRIKE",
+"id": "sample",
+"t": "tile",
+"l": "SAMPLE"
+},
+{
+"page": "STRIKE",
+"id": "builtin",
+"t": "tile",
+"l": "BUILT-IN"
+},
+{
+"page": "STRIKE",
+"id": "knob_attack",
+"t": "knob",
+"prm": "*attack",
+"l": "ATTACK"
+},
+{
+"page": "STRIKE",
+"id": "knob_bite",
+"t": "knob",
+"prm": "*bite",
+"l": "BITE"
+},
+{
+"page": "STRIKE",
+"id": "knob_tone",
+"t": "knob",
+"prm": "*tone",
+"l": "TONE"
+},
+{
+"page": "STRIKE",
+"id": "knob_wear",
+"t": "knob",
+"prm": "*wear",
+"l": "WEAR"
+},
+{
+"page": "STRIKE",
+"id": "knob_level",
+"t": "knob",
+"prm": "*level",
+"l": "LEVEL"
+},
+{
+"page": "STRIKE",
+"id": "knob_pan",
+"t": "knob",
+"prm": "*pan",
+"l": "PAN"
+},
+{
+"page": "AVALANCHE",
+"id": "panel_avalanche",
+"t": "panel",
+"sub": "sandpile randomizer",
+"l": "AVALANCHE"
+},
+{
+"page": "AVALANCHE",
+"id": "knob_feed",
+"t": "knob",
+"prm": "feed",
+"l": "FEED"
+},
+{
+"page": "AVALANCHE",
+"id": "knob_thresh",
+"t": "knob",
+"prm": "thresh",
+"l": "THRESHOLD"
+},
+{
+"page": "AVALANCHE",
+"id": "knob_spur",
+"t": "knob",
+"prm": "spur",
+"l": "EROSION"
+},
+{
+"page": "AVALANCHE",
+"id": "knob_ghost",
+"t": "knob",
+"prm": "ghost",
+"l": "GHOSTS"
+},
+{
+"page": "AVALANCHE",
+"id": "danger",
+"t": "text",
+"z": 30,
+"tr": 0.1,
+"l": "DANGER LEVEL"
+},
+{
+"page": "AVALANCHE",
+"id": "warn",
+"t": "warn"
+},
+{
+"page": "AVALANCHE",
+"id": "last",
+"t": "text"
+},
+{
+"page": "AVALANCHE",
+"id": "avalanche_go",
+"t": "tile",
+"z": 40,
+"l": "AVALANCHE!"
+},
+{
+"page": "MYCELIUM",
+"id": "panel_mycelium",
+"t": "panel",
+"sub": "spore network",
+"l": "MYCELIUM"
+},
+{
+"page": "MYCELIUM",
+"id": "network",
+"t": "net"
+},
+{
+"page": "MYCELIUM",
+"id": "hint",
+"t": "text",
+"a": "center"
+},
+{
+"page": "MYCELIUM",
+"id": "knob_myzel",
+"t": "knob",
+"prm": "myzel",
+"l": "AMOUNT"
+},
+{
+"page": "MYCELIUM",
+"id": "div_0",
+"t": "tile",
+"z": 28,
+"l": "1/32"
+},
+{
+"page": "MYCELIUM",
+"id": "div_1",
+"t": "tile",
+"z": 28,
+"l": "1/16T"
+},
+{
+"page": "MYCELIUM",
+"id": "div_2",
+"t": "tile",
+"z": 28,
+"l": "1/16"
+},
+{
+"page": "MYCELIUM",
+"id": "div_3",
+"t": "tile",
+"z": 28,
+"l": "1/8T"
+},
+{
+"page": "MYCELIUM",
+"id": "div_4",
+"t": "tile",
+"z": 28,
+"l": "1/8"
+},
+{
+"page": "MYCELIUM",
+"id": "cut",
+"t": "tile",
+"l": "CUT"
+},
+{
+"page": "COMPOST",
+"id": "panel_compost",
+"t": "panel",
+"sub": "",
+"l": "COMPOST"
+},
+{
+"page": "COMPOST",
+"id": "ring",
+"t": "ring"
+},
+{
+"page": "COMPOST",
+"id": "knob_kompost",
+"t": "knob",
+"prm": "kompost",
+"l": "COMPOST"
+},
+{
+"page": "COMPOST",
+"id": "fresh",
+"t": "tile",
+"z": 36,
+"l": "FRESH"
+},
+{
+"page": "COMPOST",
+"id": "panel_weathering",
+"t": "panel",
+"sub": "",
+"l": "WEATHERING"
+},
+{
+"page": "COMPOST",
+"id": "wear",
+"t": "wear"
+},
+{
+"page": "COMPOST",
+"id": "knob_recover",
+"t": "knob",
+"prm": "recover",
+"l": "RECOVERY"
+},
+{
+"page": "IMPRINT",
+"id": "panel_imprint",
+"t": "panel",
+"sub": "kit + groove",
+"l": "IMPRINT"
+},
+{
+"page": "IMPRINT",
+"id": "load",
+"t": "tile",
+"z": 36,
+"l": "LOAD IMPRINT"
+},
+{
+"page": "IMPRINT",
+"id": "imprint_name",
+"t": "text",
+"z": 30
+},
+{
+"page": "IMPRINT",
+"id": "imprint_info",
+"t": "text"
+},
+{
+"page": "IMPRINT",
+"id": "groove_ticks",
+"t": "groove"
+},
+{
+"page": "IMPRINT",
+"id": "knob_groove",
+"t": "knob",
+"prm": "groove",
+"l": "GROOVE"
+},
+{
+"page": "IMPRINT",
+"id": "knob_swing",
+"t": "knob",
+"prm": "swing",
+"l": "SWING"
+},
+{
+"page": "BREADCRUMBS",
+"id": "panel_breadcrumbs",
+"t": "panel",
+"sub": "randomizer",
+"l": "BREADCRUMBS"
+},
+{
+"page": "BREADCRUMBS",
+"id": "roll",
+"t": "tile",
+"z": 42,
+"l": "ROLL THE DICE"
+},
+{
+"page": "BREADCRUMBS",
+"id": "target_pattern",
+"t": "tile",
+"l": "PATTERN"
+},
+{
+"page": "BREADCRUMBS",
+"id": "target_sound",
+"t": "tile",
+"l": "SOUND"
+},
+{
+"page": "BREADCRUMBS",
+"id": "target_all",
+"t": "tile",
+"l": "ALL"
+},
+{
+"page": "BREADCRUMBS",
+"id": "knob_rndAmt",
+"t": "knob",
+"prm": "rndAmt",
+"l": "AMOUNT"
+},
+{
+"page": "BREADCRUMBS",
+"id": "trail",
+"t": "trail"
+},
+{
+"page": "BREADCRUMBS",
+"id": "crumbs",
+"t": "text",
+"a": "center"
+},
+{
+"page": "TRAUN FALLS",
+"id": "panel_tf",
+"t": "panel"
+},
+{
+"page": "TRAUN FALLS",
+"id": "tf_on",
+"t": "tile",
+"z": 29,
+"l": "TRAUN FALLS"
+},
+{
+"page": "TRAUN FALLS",
+"id": "time",
+"t": "text",
+"a": "center",
+"l": "time that breaks"
+},
+{
+"page": "TRAUN FALLS",
+"id": "knob_tfWarp",
+"t": "knob",
+"prm": "tfWarp",
+"l": "WARP"
+},
+{
+"page": "TRAUN FALLS",
+"id": "knob_tfStutter",
+"t": "knob",
+"prm": "tfStutter",
+"l": "STUTTER"
+},
+{
+"page": "TRAUN FALLS",
+"id": "knob_tfShuffle",
+"t": "knob",
+"prm": "tfShuffle",
+"l": "SHUFFLE"
+},
+{
+"page": "TRAUN FALLS",
+"id": "knob_tfFray",
+"t": "knob",
+"prm": "tfFray",
+"l": "FRAY"
+},
+{
+"page": "TRAUN FALLS",
+"id": "warp",
+"t": "warp"
+},
+{
+"page": "MASTER",
+"id": "logo",
+"t": "text",
+"z": 62,
+"tr": 0.3,
+"l": "TRAUNWERK"
+},
+{
+"page": "MASTER",
+"id": "credit",
+"t": "text",
+"z": 27,
+"l": "GRANULAR DRUM MACHINE · TROCKENMOOS · v1.0.0"
+},
+{
+"page": "MASTER",
+"id": "port",
+"t": "text",
+"z": 27,
+"l": "TWMPC, the MPC OS port: L'Cronx"
+},
+{
+"page": "MASTER",
+"id": "preset_l",
+"t": "text",
+"z": 30,
+"tr": 0.2,
+"l": "PRESET"
+},
+{
+"page": "MASTER",
+"id": "preset_prev",
+"t": "tile",
+"l": "<"
+},
+{
+"page": "MASTER",
+"id": "preset",
+"t": "tile",
+"z": 28
+},
+{
+"page": "MASTER",
+"id": "preset_next",
+"t": "tile",
+"l": ">"
+},
+{
+"page": "MASTER",
+"id": "preset_save",
+"t": "tile",
+"l": "SAVE"
+},
+{
+"page": "MASTER",
+"id": "play2",
+"t": "tile",
+"z": 34,
+"l": "PLAY"
+},
+{
+"page": "MASTER",
+"id": "host",
+"t": "text",
+"z": 30,
+"tr": 0.1
+},
+{
+"page": "MASTER",
+"id": "bpm_t",
+"t": "text",
+"z": 34
+},
+{
+"page": "MASTER",
+"id": "bpm",
+"t": "slider",
+"prm": "bpm"
+},
+{
+"page": "MASTER",
+"id": "panel_master",
+"t": "panel",
+"sub": "",
+"l": "MASTER"
+},
+{
+"page": "MASTER",
+"id": "knob_drive",
+"t": "knob",
+"prm": "drive",
+"l": "DRIVE"
+},
+{
+"page": "MASTER",
+"id": "knob_master",
+"t": "knob",
+"prm": "master",
+"l": "MASTER"
+}
+]

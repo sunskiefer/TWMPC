@@ -1,0 +1,1243 @@
+{
+ "params": [
+  {
+   "key": "inst",
+   "name": "TWMPC",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "default": 0
+  },
+  {
+   "key": "view",
+   "name": "VIEW",
+   "options": [
+    "Main",
+    "List"
+   ],
+   "default": 0
+  },
+  {
+   "key": "wheel",
+   "name": "LIST",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "preset",
+   "name": "PRESET",
+   "min": 0,
+   "max": 81,
+   "default": 1,
+   "display": "int",
+   "dynamic_display": true,
+   "nudge_pct": 6
+  },
+  {
+   "key": "sel_level",
+   "name": "LEVEL",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "sel_pan",
+   "name": "PAN",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "sel_pitch",
+   "name": "PITCH",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "sel_decay",
+   "name": "DECAY",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "sel_attack",
+   "name": "ATTACK",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "sel_bite",
+   "name": "BITE",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "sel_density",
+   "name": "DENSITY",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "sel_grain",
+   "name": "GRAIN",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "sel_spray",
+   "name": "SPRAY",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "sel_scan",
+   "name": "SCAN",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "sel_tone",
+   "name": "TONE",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "sel_wear",
+   "name": "WEAR",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "trail",
+   "name": "TRAIL",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v1_level",
+   "name": "KICK LEVEL",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v1_pan",
+   "name": "KICK PAN",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v1_pitch",
+   "name": "KICK PITCH",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v1_decay",
+   "name": "KICK DECAY",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v1_attack",
+   "name": "KICK ATTACK",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v1_bite",
+   "name": "KICK BITE",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v1_density",
+   "name": "KICK DENSITY",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v1_grain",
+   "name": "KICK GRAIN",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v1_spray",
+   "name": "KICK SPRAY",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v1_scan",
+   "name": "KICK SCAN",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v1_tone",
+   "name": "KICK TONE",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v1_wear",
+   "name": "KICK WEAR",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v1_mute",
+   "name": "KICK MUTE",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0
+  },
+  {
+   "key": "v1_solo",
+   "name": "KICK SOLO",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0
+  },
+  {
+   "key": "v2_level",
+   "name": "SNARE LEVEL",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v2_pan",
+   "name": "SNARE PAN",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v2_pitch",
+   "name": "SNARE PITCH",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v2_decay",
+   "name": "SNARE DECAY",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v2_attack",
+   "name": "SNARE ATTACK",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v2_bite",
+   "name": "SNARE BITE",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v2_density",
+   "name": "SNARE DENSITY",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v2_grain",
+   "name": "SNARE GRAIN",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v2_spray",
+   "name": "SNARE SPRAY",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v2_scan",
+   "name": "SNARE SCAN",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v2_tone",
+   "name": "SNARE TONE",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v2_wear",
+   "name": "SNARE WEAR",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v2_mute",
+   "name": "SNARE MUTE",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0
+  },
+  {
+   "key": "v2_solo",
+   "name": "SNARE SOLO",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0
+  },
+  {
+   "key": "v3_level",
+   "name": "CLAP LEVEL",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v3_pan",
+   "name": "CLAP PAN",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v3_pitch",
+   "name": "CLAP PITCH",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v3_decay",
+   "name": "CLAP DECAY",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v3_attack",
+   "name": "CLAP ATTACK",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v3_bite",
+   "name": "CLAP BITE",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v3_density",
+   "name": "CLAP DENSITY",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v3_grain",
+   "name": "CLAP GRAIN",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v3_spray",
+   "name": "CLAP SPRAY",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v3_scan",
+   "name": "CLAP SCAN",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v3_tone",
+   "name": "CLAP TONE",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v3_wear",
+   "name": "CLAP WEAR",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v3_mute",
+   "name": "CLAP MUTE",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0
+  },
+  {
+   "key": "v3_solo",
+   "name": "CLAP SOLO",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0
+  },
+  {
+   "key": "v4_level",
+   "name": "HAT LEVEL",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v4_pan",
+   "name": "HAT PAN",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v4_pitch",
+   "name": "HAT PITCH",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v4_decay",
+   "name": "HAT DECAY",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v4_attack",
+   "name": "HAT ATTACK",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v4_bite",
+   "name": "HAT BITE",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v4_density",
+   "name": "HAT DENSITY",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v4_grain",
+   "name": "HAT GRAIN",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v4_spray",
+   "name": "HAT SPRAY",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v4_scan",
+   "name": "HAT SCAN",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v4_tone",
+   "name": "HAT TONE",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v4_wear",
+   "name": "HAT WEAR",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v4_mute",
+   "name": "HAT MUTE",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0
+  },
+  {
+   "key": "v4_solo",
+   "name": "HAT SOLO",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0
+  },
+  {
+   "key": "v5_level",
+   "name": "OPEN LEVEL",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v5_pan",
+   "name": "OPEN PAN",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v5_pitch",
+   "name": "OPEN PITCH",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v5_decay",
+   "name": "OPEN DECAY",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v5_attack",
+   "name": "OPEN ATTACK",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v5_bite",
+   "name": "OPEN BITE",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v5_density",
+   "name": "OPEN DENSITY",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v5_grain",
+   "name": "OPEN GRAIN",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v5_spray",
+   "name": "OPEN SPRAY",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v5_scan",
+   "name": "OPEN SCAN",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v5_tone",
+   "name": "OPEN TONE",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v5_wear",
+   "name": "OPEN WEAR",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v5_mute",
+   "name": "OPEN MUTE",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0
+  },
+  {
+   "key": "v5_solo",
+   "name": "OPEN SOLO",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0
+  },
+  {
+   "key": "v6_level",
+   "name": "TOM LEVEL",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v6_pan",
+   "name": "TOM PAN",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v6_pitch",
+   "name": "TOM PITCH",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v6_decay",
+   "name": "TOM DECAY",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v6_attack",
+   "name": "TOM ATTACK",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v6_bite",
+   "name": "TOM BITE",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v6_density",
+   "name": "TOM DENSITY",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v6_grain",
+   "name": "TOM GRAIN",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v6_spray",
+   "name": "TOM SPRAY",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v6_scan",
+   "name": "TOM SCAN",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v6_tone",
+   "name": "TOM TONE",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v6_wear",
+   "name": "TOM WEAR",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v6_mute",
+   "name": "TOM MUTE",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0
+  },
+  {
+   "key": "v6_solo",
+   "name": "TOM SOLO",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0
+  },
+  {
+   "key": "v7_level",
+   "name": "WOOD LEVEL",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v7_pan",
+   "name": "WOOD PAN",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v7_pitch",
+   "name": "WOOD PITCH",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v7_decay",
+   "name": "WOOD DECAY",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v7_attack",
+   "name": "WOOD ATTACK",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v7_bite",
+   "name": "WOOD BITE",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v7_density",
+   "name": "WOOD DENSITY",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v7_grain",
+   "name": "WOOD GRAIN",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v7_spray",
+   "name": "WOOD SPRAY",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v7_scan",
+   "name": "WOOD SCAN",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v7_tone",
+   "name": "WOOD TONE",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v7_wear",
+   "name": "WOOD WEAR",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v7_mute",
+   "name": "WOOD MUTE",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0
+  },
+  {
+   "key": "v7_solo",
+   "name": "WOOD SOLO",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0
+  },
+  {
+   "key": "v8_level",
+   "name": "BELL LEVEL",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v8_pan",
+   "name": "BELL PAN",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v8_pitch",
+   "name": "BELL PITCH",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v8_decay",
+   "name": "BELL DECAY",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v8_attack",
+   "name": "BELL ATTACK",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v8_bite",
+   "name": "BELL BITE",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v8_density",
+   "name": "BELL DENSITY",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v8_grain",
+   "name": "BELL GRAIN",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v8_spray",
+   "name": "BELL SPRAY",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v8_scan",
+   "name": "BELL SCAN",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v8_tone",
+   "name": "BELL TONE",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v8_wear",
+   "name": "BELL WEAR",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "v8_mute",
+   "name": "BELL MUTE",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0
+  },
+  {
+   "key": "v8_solo",
+   "name": "BELL SOLO",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0
+  },
+  {
+   "key": "master",
+   "name": "MASTER",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "drive",
+   "name": "DRIVE",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "swing",
+   "name": "SWING",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "groove",
+   "name": "GROOVE",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "bpm",
+   "name": "BPM",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "play",
+   "name": "PLAY",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "feed",
+   "name": "FEED",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "thresh",
+   "name": "THRESHOLD",
+   "min": 4,
+   "max": 10,
+   "default": 4,
+   "display": "int",
+   "qlink_ticks": 3
+  },
+  {
+   "key": "spur",
+   "name": "EROSION",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "ghost",
+   "name": "GHOSTS",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "myzel",
+   "name": "MYC AMOUNT",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "myzelDiv",
+   "name": "MYC DELAY",
+   "options": [
+    "1/32",
+    "1/16T",
+    "1/16",
+    "1/8T",
+    "1/8"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "kompost",
+   "name": "COMPOST",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "recover",
+   "name": "RECOVERY",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "rndAmt",
+   "name": "ROLL AMOUNT",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "rndTarget",
+   "name": "ROLL TARGET",
+   "options": [
+    "PATTERN",
+    "SOUND",
+    "ALL"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "tfOn",
+   "name": "TRAUN FALLS",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "tfWarp",
+   "name": "WARP",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "tfStutter",
+   "name": "STUTTER",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "tfShuffle",
+   "name": "SHUFFLE",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  },
+  {
+   "key": "tfFray",
+   "name": "FRAY",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_display": true
+  }
+ ]
+}

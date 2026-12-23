@@ -1,0 +1,2240 @@
+preset Croydon Warehouse
+bpm 132
+row X...X...X...X...
+row ................
+row ....X.......X...
+row xxxxxxxxxxxxxxxx
+row ..x...x...x...x.
+row ................
+row ...x..x....x..x.
+row ................
+g drive 0.35
+g feed 0.12
+g ghost 0.4
+g kompost 0.1
+g master 0.513
+v CLAP spray 0.15
+v CLAP level 0.55
+v HAT density 360
+v HAT grain 6
+v HAT level 0.45
+v KICK pitch -2
+v KICK decay 0.42
+v KICK bite 1.2
+v OPEN decay 0.3
+v OPEN level 0.42
+m KICK HAT 0.3
+preset Iron Hall
+bpm 136
+row X...X...X...X...
+row ................
+row ....x.......x..x
+row x.xxx.xxx.xxx.xx
+row ..x...x...x...x.
+row ..........x..x..
+row ................
+row X...............
+g drive 0.35
+g feed 0.12
+g ghost 0.4
+g kompost 0.3
+g master 0.495
+v BELL pitch -14
+v BELL decay 1.8
+v BELL level 0.3
+v BELL scan 0.4
+v CLAP spray 0.15
+v CLAP level 0.55
+v HAT density 360
+v HAT grain 6
+v HAT level 0.45
+v KICK pitch -2
+v KICK decay 0.42
+v KICK bite 1.2
+v KICK tone -0.2
+v OPEN decay 0.3
+v OPEN level 0.42
+m KICK HAT 0.3
+preset Tunnel Four
+bpm 138
+row X...X...X..xX...
+row ................
+row ................
+row xxxxxxxxxxxxxxxx
+row ......x.......x.
+row ...x......x.....
+row x..x..x..x..x..x
+row ................
+g drive 0.35
+g feed 0.12
+g ghost 0.4
+g kompost 0.1
+g myzel 0.4
+g master 0.463
+v CLAP spray 0.15
+v CLAP level 0.55
+v HAT density 360
+v HAT grain 6
+v HAT level 0.45
+v KICK pitch -2
+v KICK decay 0.42
+v KICK bite 1.2
+v OPEN decay 0.3
+v OPEN level 0.42
+v TOM pitch -7
+v TOM decay 0.5
+v WOOD pitch 7
+v WOOD level 0.4
+m KICK HAT 0.3
+preset Press Line
+bpm 140
+row X...X...X...X...
+row ...............x
+row ....X.......X...
+row x.x.x.x.x.x.x.x.
+row ..x...x...x...x.
+row ................
+row x.xx.x.xx.x.x.xx
+row ................
+g drive 0.55
+g feed 0.12
+g ghost 0.4
+g kompost 0.1
+g master 0.504
+v CLAP spray 0.15
+v CLAP level 0.55
+v HAT density 360
+v HAT grain 6
+v HAT level 0.45
+v KICK pitch -2
+v KICK decay 0.3
+v KICK bite 1.2
+v OPEN decay 0.3
+v OPEN level 0.42
+v WOOD grain 60
+v WOOD scan 0.5
+v WOOD pitch -5
+v WOOD level 0.55
+m KICK HAT 0.3
+preset Night Bus 119
+bpm 128
+row X...X...X...X...
+row ................
+row ....x.......x...
+row ..x...x...x...x.
+row ................
+row x......x..x.....
+row ....x.x.....x.x.
+row ........x.......
+g drive 0.35
+g feed 0.12
+g ghost 0.4
+g kompost 0.1
+g swing 0.08
+g master 0.47
+v BELL pitch 5
+v BELL level 0.3
+v CLAP spray 0.15
+v CLAP level 0.55
+v HAT density 360
+v HAT grain 6
+v HAT level 0.45
+v KICK pitch -2
+v KICK decay 0.42
+v KICK bite 1.2
+v OPEN decay 0.3
+v OPEN level 0.42
+v TOM pitch -4
+m KICK HAT 0.3
+preset Strobe Room
+bpm 142
+row X...X...X...X.x.
+row ............x.xx
+row ....X.......X...
+row xxxxxxxxxxxxxxxx
+row ..x...x...x...x.
+row ................
+row ................
+row x..x..x..x..x..x
+g drive 0.35
+g feed 0.12
+g ghost 0.4
+g kompost 0.1
+g tfOn 1
+g tfWarp 0.15
+g tfStutter 0.25
+g tfShuffle 0
+g tfFray 0.2
+g master 0.484
+v BELL pitch 12
+v BELL decay 0.2
+v BELL grain 8
+v BELL level 0.28
+v CLAP spray 0.15
+v CLAP level 0.55
+v HAT density 360
+v HAT grain 6
+v HAT level 0.45
+v HAT tone 0.4
+v KICK pitch -2
+v KICK decay 0.42
+v KICK bite 1.2
+v OPEN decay 0.3
+v OPEN level 0.42
+m KICK HAT 0.3
+preset Sunday Basement
+bpm 123
+row X...X...X...X...
+row ................
+row ....X.......X...
+row x.x.x.x.x.x.x.x.
+row ..x...x...x...x.
+row ................
+row ...x..x...x..x..
+row ................
+g swing 0.12
+g drive 0.2
+g feed 0.1
+g ghost 0.35
+g master 0.51
+v CLAP decay 0.3
+v CLAP level 0.62
+v HAT level 0.42
+v HAT density 260
+v KICK decay 0.5
+v KICK tone -0.1
+v OPEN decay 0.35
+v OPEN level 0.45
+m CLAP HAT 0.2
+preset Rubber Floor
+bpm 125
+row X...X...X...X..x
+row ................
+row ....X.......X...
+row x.x.x.xxx.x.x.xx
+row ..x...x...x...x.
+row x..x..x.........
+row ................
+row ................
+g swing 0.12
+g drive 0.2
+g feed 0.1
+g ghost 0.35
+g master 0.479
+v CLAP decay 0.3
+v CLAP level 0.62
+v HAT level 0.42
+v HAT density 260
+v KICK decay 0.5
+v KICK tone -0.1
+v OPEN decay 0.35
+v OPEN level 0.45
+v TOM pitch 2
+v TOM decay 0.25
+m CLAP HAT 0.2
+preset Dusty Keys
+bpm 120
+row X...X...X...X...
+row ......x........x
+row ....x.......x...
+row x.x.x.x.x.x.x.x.
+row ..x...x...x...x.
+row ................
+row x...x..x..x.....
+row x......x........
+g swing 0.12
+g drive 0.2
+g feed 0.1
+g ghost 0.35
+g kompost 0.25
+g master 0.524
+v BELL pitch -3
+v BELL decay 1.2
+v BELL level 0.3
+v BELL spray 0.3
+v CLAP decay 0.3
+v CLAP level 0.62
+v HAT level 0.42
+v HAT density 260
+v KICK decay 0.5
+v KICK tone -0.1
+v OPEN decay 0.35
+v OPEN level 0.45
+m CLAP HAT 0.2
+preset Vinyl Shuffle
+bpm 124
+row X...X...X...X...
+row ....x.......x..x
+row ................
+row xxxxxxxxxxxxxxxx
+row ..x...x...x.....
+row ................
+row x..x....x..x....
+row ................
+g swing 0.22
+g drive 0.2
+g feed 0.1
+g ghost 0.35
+g master 0.515
+v CLAP decay 0.3
+v CLAP level 0.62
+v HAT level 0.42
+v HAT density 260
+v HAT wear 0.6
+v KICK decay 0.5
+v KICK tone -0.1
+v OPEN decay 0.35
+v OPEN level 0.45
+v SNARE decay 0.18
+v SNARE pitch 3
+m CLAP HAT 0.2
+preset Late Garden
+bpm 122
+row X...X...X...X...
+row ................
+row ....X.......X...
+row ..x...x...x...x.
+row ................
+row ...x..x....x....
+row x.x..x.x..x.x...
+row ............x...
+g swing 0.12
+g drive 0.2
+g feed 0.1
+g ghost 0.35
+g myzel 0.6
+g myzelDiv 3
+g master 0.488
+v CLAP decay 0.3
+v CLAP level 0.62
+v HAT level 0.42
+v HAT density 260
+v KICK decay 0.5
+v KICK tone -0.1
+v OPEN decay 0.35
+v OPEN level 0.45
+v TOM level 0.55
+v WOOD pitch 5
+v WOOD level 0.45
+m CLAP HAT 0.2
+preset Double Decker
+bpm 126
+row X...X...X.x.X...
+row ................
+row ....X..x....X...
+row x.x.x.x.x.x.x.x.
+row ..x...x...x...x.
+row ................
+row ................
+row x..x..x...x..x..
+g swing 0.12
+g drive 0.2
+g feed 0.1
+g ghost 0.35
+g master 0.487
+v BELL pitch 7
+v BELL decay 0.3
+v BELL level 0.35
+v CLAP decay 0.3
+v CLAP level 0.62
+v HAT level 0.42
+v HAT density 260
+v KICK decay 0.5
+v KICK tone -0.1
+v OPEN decay 0.35
+v OPEN level 0.45
+m CLAP HAT 0.2
+preset Deep Moss
+bpm 116
+row X...X...X...X...
+row ................
+row ............x...
+row ..x...x...x...x.
+row ................
+row ................
+row ......x.........
+row x...............
+g kompost 0.55
+g recover 4
+g feed 0.15
+g ghost 0.6
+g myzel 0.5
+g myzelDiv 4
+g master 0.563
+v BELL pitch -12
+v BELL decay 2.5
+v BELL level 0.3
+v CLAP decay 0.9
+v CLAP spray 0.4
+v CLAP level 0.5
+v HAT level 0.35
+v KICK pitch -4
+v KICK decay 0.8
+v KICK tone -0.3
+v SNARE spray 0.35
+v SNARE decay 0.6
+v SNARE level 0.6
+m SNARE CLAP 0.4
+m KICK TOM 0.3
+preset Echo Yard
+bpm 76
+row X.....x.X.......
+row ........x.......
+row ................
+row x.x.x.x.x.x.x.x.
+row ......x.......x.
+row ...........x..x.
+row ................
+row ................
+g kompost 0.55
+g recover 4
+g feed 0.15
+g ghost 0.6
+g myzel 0.5
+g myzelDiv 4
+g master 0.603
+v CLAP decay 0.9
+v CLAP spray 0.4
+v CLAP level 0.5
+v HAT level 0.35
+v KICK pitch -4
+v KICK decay 0.8
+v KICK tone -0.3
+v SNARE spray 0.35
+v SNARE decay 0.6
+v SNARE level 0.6
+v TOM pitch -6
+v TOM decay 0.9
+m SNARE CLAP 0.4
+m KICK TOM 0.3
+preset Rain on Tin
+bpm 120
+row X...X...X...X...
+row ................
+row ....x...........
+row x..x..x..x..x..x
+row ................
+row ................
+row ..x..x....x..x..
+row ................
+g kompost 0.55
+g recover 4
+g feed 0.15
+g ghost 0.6
+g myzel 0.5
+g myzelDiv 4
+g master 0.55
+v CLAP decay 0.9
+v CLAP spray 0.4
+v CLAP level 0.5
+v HAT level 0.35
+v HAT density 80
+v HAT grain 12
+v HAT spray 0.5
+v HAT decay 0.25
+v KICK pitch -4
+v KICK decay 0.8
+v KICK tone -0.3
+v SNARE spray 0.35
+v SNARE decay 0.6
+v SNARE level 0.6
+v WOOD spray 0.4
+m SNARE CLAP 0.4
+m KICK TOM 0.3
+preset Slow Tide
+bpm 80
+row X.........x.....
+row ....x.......x...
+row ................
+row x...x...x...x...
+row ................
+row ..............x.
+row ................
+row ....x...........
+g kompost 0.75
+g recover 4
+g feed 0.15
+g ghost 0.6
+g myzel 0.5
+g myzelDiv 4
+g master 0.584
+v BELL pitch -9
+v BELL scan 0.3
+v BELL decay 2.2
+v BELL level 0.32
+v CLAP decay 0.9
+v CLAP spray 0.4
+v CLAP level 0.5
+v HAT level 0.35
+v KICK pitch -4
+v KICK decay 0.8
+v KICK tone -0.3
+v SNARE spray 0.35
+v SNARE decay 0.6
+v SNARE level 0.6
+m SNARE CLAP 0.4
+m KICK TOM 0.3
+preset Channel Fog
+bpm 122
+row X...X...X...X...
+row ................
+row ...............x
+row ..x...x...x..xx.
+row ................
+row x...............
+row ................
+row ........x.......
+g kompost 0.55
+g recover 4
+g feed 0.15
+g ghost 0.6
+g myzel 0.5
+g myzelDiv 4
+g master 0.427
+v CLAP decay 0.9
+v CLAP spray 0.4
+v CLAP level 0.5
+v HAT level 0.35
+v KICK pitch -4
+v KICK decay 0.8
+v KICK tone -0.3
+v SNARE spray 0.35
+v SNARE decay 0.6
+v SNARE level 0.6
+v TOM pitch -12
+v TOM decay 1.6
+v TOM scan 0.3
+v TOM level 0.6
+m SNARE CLAP 0.4
+m KICK TOM 0.3
+preset Chalk Pit
+bpm 118
+row X...X...X...X...
+row ............x...
+row ....x...........
+row ................
+row ..x.......x.....
+row ................
+row x.....x.....x...
+row ................
+g kompost 0.55
+g recover 7
+g feed 0.15
+g ghost 0.6
+g myzel 0.5
+g myzelDiv 4
+g master 0.309
+v CLAP decay 0.9
+v CLAP spray 0.4
+v CLAP level 0.5
+v HAT level 0.35
+v KICK pitch -4
+v KICK decay 0.8
+v KICK tone -0.3
+v SNARE spray 0.35
+v SNARE decay 0.6
+v SNARE level 0.6
+v WOOD pitch -9
+v WOOD decay 0.4
+v WOOD spray 0.3
+m SNARE CLAP 0.4
+m KICK TOM 0.3
+preset Brick Lane Cut
+bpm 138
+row X.x.......x.....
+row ....X..x.x..X..x
+row ................
+row x.x.x.x.x.x.x.x.
+row ..............x.
+row ................
+row ................
+row ................
+g drive 0.35
+g swing 0.1
+g feed 0.2
+g ghost 0.55
+g master 0.581
+v HAT level 0.42
+v KICK decay 0.35
+v KICK bite 1.2
+v SNARE decay 0.24
+v SNARE bite 1.25
+m SNARE WOOD 0.25
+preset Stairwell
+bpm 132
+row X..x..x...x..x..
+row ....X.......X...
+row ...............x
+row x.xxx.x.x.xxx.x.
+row ................
+row ................
+row .......x........
+row ................
+g drive 0.35
+g swing 0.1
+g feed 0.2
+g ghost 0.55
+g kompost 0.2
+g master 0.538
+v HAT level 0.42
+v KICK decay 0.35
+v KICK bite 1.2
+v SNARE decay 0.24
+v SNARE bite 1.25
+v SNARE pitch -3
+m SNARE WOOD 0.25
+preset Loose Bolts
+bpm 142
+row X.....x.xx......
+row ....X..x....X.x.
+row ................
+row xxxxxxxxxxxxxxxx
+row ................
+row .x...........x..
+row ..x...x....x...x
+row ................
+g drive 0.35
+g swing 0.1
+g feed 0.2
+g ghost 0.55
+g master 0.511
+v HAT level 0.42
+v HAT wear 0.7
+v KICK decay 0.35
+v KICK bite 1.2
+v SNARE decay 0.24
+v SNARE bite 1.25
+v WOOD pitch 4
+v WOOD level 0.5
+m SNARE WOOD 0.25
+preset Rucksack
+bpm 104
+row X.x...x...x.x...
+row ....X..x....X...
+row ................
+row x.x.x.x.x.x.x.x.
+row ......x.........
+row ................
+row ................
+row x......x........
+g drive 0.35
+g swing 0.25
+g feed 0.2
+g ghost 0.55
+g master 0.505
+v BELL pitch -5
+v BELL level 0.3
+v HAT level 0.42
+v KICK decay 0.35
+v KICK bite 1.2
+v SNARE decay 0.24
+v SNARE bite 1.25
+m SNARE WOOD 0.25
+preset Half Pipe
+bpm 140
+row X......x..x.....
+row ........X......x
+row ........x.......
+row x.xxx.xxx.xxx.xx
+row ................
+row ............x.x.
+row ................
+row ................
+g drive 0.35
+g swing 0.1
+g feed 0.2
+g ghost 0.55
+g master 0.519
+v HAT level 0.42
+v KICK decay 0.6
+v KICK bite 1.2
+v KICK pitch -3
+v SNARE decay 0.24
+v SNARE bite 1.25
+m SNARE WOOD 0.25
+preset Torn Tape
+bpm 144
+row X.x.....x.x...x.
+row ....X.x.....X..x
+row ................
+row xx.xxx.xxx.xxx.x
+row ................
+row ................
+row x...x.....x.....
+row ................
+g drive 0.35
+g swing 0.1
+g feed 0.2
+g ghost 0.55
+g tfOn 1
+g tfWarp 0.35
+g tfStutter 0.4
+g tfShuffle 0.2
+g tfFray 0.4
+g master 0.488
+v HAT level 0.42
+v KICK decay 0.35
+v KICK bite 1.2
+v SNARE decay 0.24
+v SNARE bite 1.25
+v SNARE scan 0.6
+v SNARE grain 14
+m SNARE WOOD 0.25
+preset Selhurst Rush
+bpm 172
+row X.x.......xx....
+row ....X..x.x..X..x
+row ................
+row x.x.x.x.x.x.x.x.
+row ..............x.
+row ................
+row ................
+row ................
+g drive 0.35
+g swing 0.08
+g feed 0.25
+g ghost 0.5
+g master 0.549
+v HAT level 0.4
+v HAT decay 0.06
+v KICK decay 0.35
+v KICK pitch -1
+v SNARE decay 0.2
+v SNARE bite 1.3
+v SNARE pitch 2
+m SNARE WOOD 0.3
+preset Concrete Vines
+bpm 168
+row X..x......x.....
+row ....X..x.x....X.
+row ................
+row x.xxx.x.x.xxx.x.
+row ................
+row ..x........x....
+row ................
+row ................
+g drive 0.35
+g swing 0.08
+g feed 0.25
+g ghost 0.5
+g myzel 0.7
+g master 0.554
+v HAT level 0.4
+v HAT decay 0.06
+v KICK decay 0.35
+v KICK pitch -1
+v SNARE decay 0.2
+v SNARE bite 1.3
+v SNARE pitch 2
+v TOM pitch 5
+v TOM decay 0.2
+m SNARE WOOD 0.3
+preset Snare Weather
+bpm 174
+row X.........x.....
+row x.x.X.xx.x.xX.xx
+row ................
+row x.x.x.x.x.x.x.x.
+row ................
+row ................
+row ................
+row x...............
+g drive 0.35
+g swing 0.08
+g feed 0.25
+g ghost 0.5
+g recover 2.5
+g master 0.583
+v BELL pitch -10
+v BELL decay 2
+v BELL level 0.28
+v HAT level 0.4
+v HAT decay 0.06
+v KICK decay 0.35
+v KICK pitch -1
+v SNARE decay 0.2
+v SNARE bite 1.3
+v SNARE pitch 2
+v SNARE wear 0.7
+m SNARE WOOD 0.3
+preset Sub Station
+bpm 174
+row X.....x...x.....
+row ....X.......X..x
+row ................
+row x.x.x.x.x.x.x.x.
+row ...........x....
+row x.........x.....
+row ................
+row ................
+g drive 0.35
+g swing 0.08
+g feed 0.25
+g ghost 0.5
+g master 0.541
+v HAT level 0.4
+v HAT decay 0.06
+v KICK decay 0.35
+v KICK pitch -1
+v SNARE decay 0.2
+v SNARE bite 1.3
+v SNARE pitch 2
+v TOM pitch -17
+v TOM decay 1.4
+v TOM level 0.8
+v TOM bite 0.4
+m SNARE WOOD 0.3
+preset Broken Lift
+bpm 170
+row X.x...x.....x...
+row ....X.x.x...X.x.
+row ................
+row xxxxxxxxxxxxxxxx
+row ................
+row ................
+row ...x..x....x..x.
+row ................
+g drive 0.35
+g swing 0.08
+g feed 0.25
+g ghost 0.5
+g tfOn 1
+g tfWarp 0.4
+g tfStutter 0.6
+g tfShuffle 0.3
+g tfFray 0.3
+g master 0.501
+v HAT level 0.4
+v HAT decay 0.06
+v KICK decay 0.35
+v KICK pitch -1
+v SNARE decay 0.2
+v SNARE bite 1.3
+v SNARE pitch 2
+v WOOD pitch 9
+v WOOD level 0.42
+m SNARE WOOD 0.3
+preset Canopy
+bpm 168
+row X.........x..x..
+row ....X..x....X...
+row ............x...
+row xx.xx.xxxx.xx.xx
+row ................
+row ................
+row x..x..x.....x...
+row ....x......x....
+g drive 0.35
+g swing 0.08
+g feed 0.25
+g ghost 0.5
+g kompost 0.3
+g master 0.599
+v BELL pitch 2
+v BELL decay 0.8
+v BELL level 0.28
+v HAT level 0.4
+v HAT decay 0.06
+v KICK decay 0.35
+v KICK pitch -1
+v SNARE decay 0.2
+v SNARE bite 1.3
+v SNARE pitch 2
+m SNARE WOOD 0.3
+preset Vector Street
+bpm 128
+row X.....x...x.....
+row ....X.......X...
+row ................
+row xxxxxxxxxxxxxxxx
+row ..x.......x.....
+row ................
+row ................
+row ................
+g drive 0.25
+g feed 0.1
+g ghost 0.4
+g master 0.562
+v CLAP level 0.5
+v HAT level 0.45
+v HAT decay 0.05
+v HAT density 420
+v HAT grain 5
+v KICK decay 0.6
+v KICK pitch -2
+v KICK bite 1.1
+v SNARE decay 0.22
+v SNARE tone 0.2
+m KICK WOOD 0.2
+preset Copper Robot
+bpm 124
+row X..x..x.........
+row ....X.......X...
+row ....x.......x...
+row x.x.x.x.x.x.x.x.
+row ................
+row ..........x.x.xx
+row ................
+row x...x.x...x.x...
+g drive 0.25
+g feed 0.1
+g ghost 0.4
+g master 0.527
+v BELL pitch 9
+v BELL decay 0.25
+v BELL grain 7
+v BELL level 0.32
+v CLAP level 0.5
+v HAT level 0.45
+v HAT decay 0.05
+v HAT density 420
+v HAT grain 5
+v KICK decay 0.6
+v KICK pitch -2
+v KICK bite 1.1
+v SNARE decay 0.22
+v SNARE tone 0.2
+v TOM pitch 6
+v TOM decay 0.18
+m KICK WOOD 0.2
+preset Pager Code
+bpm 134
+row X.....x..x..x...
+row ....X.......X..x
+row ................
+row x.xxx.xxx.xxx.xx
+row ................
+row ................
+row x..x..x..x..x...
+row ..x..x....x..x..
+g drive 0.25
+g feed 0.1
+g ghost 0.4
+g master 0.524
+v BELL pitch 16
+v BELL decay 0.12
+v BELL grain 4
+v BELL level 0.28
+v CLAP level 0.5
+v HAT level 0.45
+v HAT decay 0.05
+v HAT density 420
+v HAT grain 5
+v KICK decay 0.6
+v KICK pitch -2
+v KICK bite 1.1
+v SNARE decay 0.22
+v SNARE tone 0.2
+m KICK WOOD 0.2
+preset Cold Circuit
+bpm 130
+row X.x.....x.x.....
+row ....X.......X...
+row ................
+row x...x...x...x.x.
+row ......x.........
+row ...........x..x.
+row ................
+row X...............
+g drive 0.25
+g feed 0.1
+g ghost 0.4
+g kompost 0.35
+g master 0.52
+v BELL pitch -7
+v BELL scan 0.2
+v BELL decay 2.4
+v BELL level 0.3
+v CLAP level 0.5
+v HAT level 0.45
+v HAT decay 0.05
+v HAT density 420
+v HAT grain 5
+v KICK decay 0.6
+v KICK pitch -2
+v KICK bite 1.1
+v SNARE decay 0.22
+v SNARE tone 0.2
+m KICK WOOD 0.2
+preset Lift Music
+bpm 120
+row X......x..x.....
+row ....x.......x...
+row ............x...
+row xxxxxxxxxxxxxxxx
+row ..x...x...x...x.
+row ................
+row ...x..x...x.....
+row ................
+g drive 0.25
+g feed 0.1
+g ghost 0.4
+g swing 0.14
+g master 0.601
+v CLAP level 0.5
+v HAT level 0.45
+v HAT decay 0.05
+v HAT density 420
+v HAT grain 5
+v HAT tone 0.5
+v KICK decay 0.6
+v KICK pitch -2
+v KICK bite 1.1
+v SNARE decay 0.22
+v SNARE tone 0.2
+m KICK WOOD 0.2
+preset Magnet Rail
+bpm 136
+row X.....x...x..x..
+row ....X..x....X...
+row ................
+row xxxxx.xxxxxxx.xx
+row ................
+row x..x............
+row ................
+row ........x...x...
+g drive 0.45
+g feed 0.1
+g ghost 0.4
+g master 0.459
+v BELL pitch 4
+v BELL level 0.3
+v CLAP level 0.5
+v HAT level 0.45
+v HAT decay 0.05
+v HAT density 420
+v HAT grain 5
+v KICK decay 0.6
+v KICK pitch -2
+v KICK bite 1.1
+v SNARE decay 0.22
+v SNARE tone 0.2
+v TOM pitch -9
+v TOM decay 0.7
+m KICK WOOD 0.2
+preset Corner Shop
+bpm 90
+row X.....x..x......
+row ....X.......X...
+row ................
+row x.x.x.x.x.x.x.x.
+row ..............x.
+row ................
+row ................
+row ................
+g swing 0.2
+g drive 0.3
+g feed 0.08
+g ghost 0.4
+g master 0.589
+v HAT level 0.4
+v KICK decay 0.5
+v KICK pitch -2
+v KICK tone -0.15
+v SNARE decay 0.35
+v SNARE pitch -2
+v SNARE bite 1.2
+m SNARE HAT 0.15
+preset Crate Nine
+bpm 93
+row X..x......x..x..
+row ....X.......X...
+row ................
+row x.xxx.x.x.x.x.xx
+row ................
+row ................
+row ......x.........
+row x......x........
+g swing 0.2
+g drive 0.3
+g feed 0.08
+g ghost 0.4
+g kompost 0.25
+g master 0.549
+v BELL pitch -8
+v BELL decay 1.4
+v BELL spray 0.4
+v BELL level 0.28
+v HAT level 0.4
+v KICK decay 0.5
+v KICK pitch -2
+v KICK tone -0.15
+v SNARE decay 0.35
+v SNARE pitch -2
+v SNARE bite 1.2
+m SNARE HAT 0.15
+preset Brown Paper
+bpm 84
+row X.x.....x.x.....
+row ....X.......X..x
+row ................
+row x.x.x.x.x.x.x.x.
+row ................
+row ...........x....
+row ................
+row ................
+g swing 0.2
+g drive 0.3
+g feed 0.08
+g ghost 0.4
+g kompost 0.4
+g master 0.561
+v HAT level 0.4
+v KICK decay 0.5
+v KICK pitch -2
+v KICK tone -0.15
+v SNARE decay 0.35
+v SNARE pitch -2
+v SNARE bite 1.2
+v SNARE wear 0.6
+v SNARE tone -0.3
+m SNARE HAT 0.15
+preset Bus Stop Nod
+bpm 88
+row X......x..x.....
+row ....X.......X...
+row ....x.......x...
+row x.x.x.xxx.x.x.x.
+row ................
+row ................
+row x..x..x.........
+row ................
+g swing 0.28
+g drive 0.3
+g feed 0.08
+g ghost 0.4
+g master 0.563
+v HAT level 0.4
+v KICK decay 0.5
+v KICK pitch -2
+v KICK tone -0.15
+v SNARE decay 0.35
+v SNARE pitch -2
+v SNARE bite 1.2
+v WOOD pitch -4
+v WOOD level 0.45
+m SNARE HAT 0.15
+preset Low Ceiling
+bpm 78
+row X.........x.....
+row ....X.......X...
+row ................
+row x...x...x...x...
+row ................
+row x..............x
+row ................
+row ....x..x........
+g swing 0.2
+g drive 0.3
+g feed 0.08
+g ghost 0.4
+g master 0.598
+v BELL pitch -3
+v BELL level 0.28
+v HAT level 0.4
+v KICK decay 0.5
+v KICK pitch -2
+v KICK tone -0.15
+v SNARE decay 0.35
+v SNARE pitch -2
+v SNARE bite 1.2
+v TOM pitch -16
+v TOM decay 1.6
+v TOM level 0.8
+v TOM bite 0.4
+m SNARE HAT 0.15
+preset Pocket Change
+bpm 96
+row X..x..x...x.....
+row ....X.......X...
+row ................
+row xx.xxx.xxx.xxx.x
+row ......x.........
+row ................
+row ..x....x..x....x
+row ................
+g swing 0.2
+g drive 0.3
+g feed 0.08
+g ghost 0.4
+g master 0.535
+v HAT level 0.4
+v KICK decay 0.5
+v KICK pitch -2
+v KICK tone -0.15
+v SNARE decay 0.35
+v SNARE pitch -2
+v SNARE bite 1.2
+v WOOD pitch 11
+v WOOD decay 0.07
+v WOOD level 0.42
+m SNARE HAT 0.15
+preset Tower Block
+bpm 140
+row X......x..x.....
+row ................
+row ........X.......
+row xxxxxxxxxxxxxxxx
+row ................
+row X......x..x.....
+row ................
+row ................
+g drive 0.4
+g feed 0.05
+g ghost 0.3
+g tfOn 1
+g tfWarp 0
+g tfStutter 0.35
+g tfShuffle 0
+g tfFray 0.1
+g master 0.504
+v CLAP level 0.7
+v HAT level 0.42
+v HAT decay 0.05
+v HAT density 450
+v HAT grain 5
+v KICK decay 0.4
+v KICK pitch 1
+v TOM pitch -19
+v TOM decay 1.9
+v TOM level 0.85
+v TOM bite 0.35
+v TOM spray 0.02
+m CLAP SNARE 0.2
+preset Glass Teeth
+bpm 144
+row X.....x.....x...
+row ................
+row ........X......x
+row x.xxx.xxx.xxx.xx
+row ...........x....
+row X.....x.....x...
+row ................
+row x...x...x...x...
+g drive 0.4
+g feed 0.05
+g ghost 0.3
+g master 0.499
+v BELL pitch 7
+v BELL decay 0.6
+v BELL level 0.3
+v CLAP level 0.7
+v HAT level 0.42
+v HAT decay 0.05
+v HAT density 450
+v HAT grain 5
+v KICK decay 0.4
+v KICK pitch 1
+v TOM pitch -19
+v TOM decay 1.9
+v TOM level 0.85
+v TOM bite 0.35
+v TOM spray 0.02
+m CLAP SNARE 0.2
+preset Night Fare
+bpm 132
+row X..x......x.....
+row ............x...
+row ........X.......
+row x.x.x.x.x.x.x.x.
+row ................
+row X.........x.....
+row ....x..x........
+row ................
+g drive 0.4
+g feed 0.05
+g ghost 0.3
+g kompost 0.2
+g master 0.537
+v CLAP level 0.7
+v HAT level 0.42
+v HAT decay 0.05
+v HAT density 450
+v HAT grain 5
+v KICK decay 0.4
+v KICK pitch 1
+v TOM pitch -19
+v TOM decay 1.9
+v TOM level 0.85
+v TOM bite 0.35
+v TOM spray 0.02
+v WOOD pitch 5
+m CLAP SNARE 0.2
+preset Steel Shutter
+bpm 146
+row X.x.......x..x..
+row ........X.......
+row ........x.......
+row xxxxxxxxxxxxxxxx
+row ................
+row X.........x.....
+row ................
+row ..x...........x.
+g drive 0.6
+g feed 0.05
+g ghost 0.3
+g master 0.492
+v BELL pitch -13
+v BELL decay 1.6
+v BELL level 0.32
+v BELL scan 0.4
+v CLAP level 0.7
+v HAT level 0.42
+v HAT decay 0.05
+v HAT density 450
+v HAT grain 5
+v KICK decay 0.4
+v KICK pitch 1
+v TOM pitch -19
+v TOM decay 1.9
+v TOM level 0.85
+v TOM bite 0.35
+v TOM spray 0.02
+m CLAP SNARE 0.2
+preset Slow Smoke
+bpm 126
+row X.........x.....
+row ................
+row ........X.......
+row x.x.x.x.x.xxx.x.
+row ..............x.
+row X.........x.....
+row ................
+row ....x.......x...
+g drive 0.4
+g feed 0.05
+g ghost 0.3
+g kompost 0.35
+g master 0.585
+v BELL pitch -5
+v BELL spray 0.5
+v BELL decay 1.8
+v BELL level 0.28
+v CLAP level 0.7
+v HAT level 0.42
+v HAT decay 0.05
+v HAT density 450
+v HAT grain 5
+v KICK decay 0.4
+v KICK pitch 1
+v TOM pitch -19
+v TOM decay 1.9
+v TOM level 0.85
+v TOM bite 0.35
+v TOM spray 0.02
+m CLAP SNARE 0.2
+preset Ice Drill
+bpm 150
+row X...x.....x...x.
+row ................
+row ........X...x...
+row xxxxxxx.xxxxxxx.
+row ................
+row X...x.....x.....
+row x..x..x..x..x..x
+row ................
+g drive 0.4
+g feed 0.05
+g ghost 0.3
+g tfOn 1
+g tfWarp 0.1
+g tfStutter 0.6
+g tfShuffle 0.1
+g tfFray 0.2
+g master 0.474
+v CLAP level 0.7
+v HAT level 0.42
+v HAT decay 0.05
+v HAT density 450
+v HAT grain 5
+v KICK decay 0.4
+v KICK pitch 1
+v TOM pitch -19
+v TOM decay 1.9
+v TOM level 0.85
+v TOM bite 0.35
+v TOM spray 0.02
+v WOOD pitch 14
+v WOOD grain 5
+v WOOD decay 0.05
+v WOOD level 0.36
+m CLAP SNARE 0.2
+preset Scrap Yard
+bpm 126
+row X...X...X...X...
+row ....X.......X..x
+row ................
+row xxxxxxxxxxxxxxxx
+row ................
+row ................
+row x.xx.x.xx.x.x.xx
+row x...............
+g drive 0.8
+g kompost 0.45
+g recover 3
+g feed 0.3
+g ghost 0.6
+g spur 0.03
+g master 0.45
+v BELL pitch -16
+v BELL scan 0.2
+v BELL decay 2.2
+v BELL level 0.35
+v HAT density 60
+v HAT grain 4
+v HAT spray 0.7
+v HAT level 0.4
+v KICK decay 0.4
+v KICK bite 1.4
+v KICK tone -0.1
+v SNARE scan 0.4
+v SNARE grain 50
+v SNARE spray 0.4
+v WOOD pitch -9
+v WOOD scan 0.4
+v WOOD grain 70
+v WOOD level 0.75
+m WOOD BELL 0.3
+m KICK TOM 0.3
+preset Steam Valve
+bpm 106
+row X..x..X..x..X...
+row ....X.......X...
+row ................
+row x.x.x.x.x.x.x.x.
+row ......x.......x.
+row ................
+row x..x..x..x..x..x
+row ................
+g drive 0.8
+g kompost 0.45
+g recover 3
+g feed 0.3
+g ghost 0.6
+g spur 0.03
+g master 0.431
+v BELL pitch -16
+v BELL scan 0.2
+v BELL decay 2.2
+v BELL level 0.35
+v HAT density 60
+v HAT grain 4
+v HAT spray 0.7
+v HAT level 0.4
+v KICK decay 0.4
+v KICK bite 1.4
+v KICK tone -0.1
+v OPEN decay 0.9
+v OPEN scan 0.4
+v OPEN level 0.5
+v SNARE scan 0.4
+v SNARE grain 50
+v SNARE spray 0.4
+v WOOD pitch -9
+v WOOD scan 0.4
+v WOOD grain 70
+v WOOD level 0.75
+m WOOD BELL 0.3
+m KICK TOM 0.3
+preset Rivet Gun
+bpm 138
+row X...X...X...X...
+row ....xxxx....xxxx
+row ................
+row xxxxxxxxxxxxxxxx
+row ................
+row x..x..x.........
+row ................
+row ........x.......
+g drive 0.8
+g kompost 0.45
+g recover 3
+g feed 0.3
+g ghost 0.6
+g spur 0.03
+g master 0.408
+v BELL pitch -16
+v BELL scan 0.2
+v BELL decay 2.2
+v BELL level 0.35
+v HAT density 60
+v HAT grain 4
+v HAT spray 0.7
+v HAT level 0.4
+v KICK decay 0.4
+v KICK bite 1.4
+v KICK tone -0.1
+v SNARE scan 0.4
+v SNARE grain 50
+v SNARE spray 0.4
+v SNARE decay 0.12
+v SNARE wear 0.8
+v WOOD pitch -9
+v WOOD scan 0.4
+v WOOD grain 70
+v WOOD level 0.75
+m WOOD BELL 0.3
+m KICK TOM 0.3
+preset Slag Heap
+bpm 96
+row X.....X...X.....
+row ....X.......X...
+row ............x...
+row ................
+row ................
+row x.x...x.x...x...
+row xxxx....xxxx....
+row x...............
+g drive 0.8
+g kompost 0.8
+g recover 3
+g feed 0.3
+g ghost 0.6
+g spur 0.03
+g master 0.309
+v BELL pitch -16
+v BELL scan 0.2
+v BELL decay 2.2
+v BELL level 0.35
+v HAT density 60
+v HAT grain 4
+v HAT spray 0.7
+v HAT level 0.4
+v KICK decay 0.4
+v KICK bite 1.4
+v KICK tone -0.1
+v SNARE scan 0.4
+v SNARE grain 50
+v SNARE spray 0.4
+v TOM pitch -10
+v TOM scan 0.3
+v TOM decay 1.1
+v WOOD pitch -9
+v WOOD scan 0.4
+v WOOD grain 70
+v WOOD level 0.75
+m WOOD BELL 0.3
+m KICK TOM 0.3
+preset Night Shift
+bpm 134
+row X...X...X...X...
+row ................
+row ....X.......X...
+row xxxxxxxxxxxxxxxx
+row ..x...x...x...x.
+row ................
+row x...x..x..x...x.
+row ................
+g drive 0.8
+g kompost 0.45
+g recover 3
+g feed 0.3
+g ghost 0.6
+g spur 0.03
+g master 0.311
+v BELL pitch -16
+v BELL scan 0.2
+v BELL decay 2.2
+v BELL level 0.35
+v CLAP spray 0.6
+v CLAP scan 0.5
+v HAT density 60
+v HAT grain 4
+v HAT spray 0.7
+v HAT level 0.4
+v KICK decay 0.4
+v KICK bite 1.4
+v KICK tone -0.1
+v SNARE scan 0.4
+v SNARE grain 50
+v SNARE spray 0.4
+v WOOD pitch -9
+v WOOD scan 0.4
+v WOOD grain 70
+v WOOD level 0.75
+m WOOD BELL 0.3
+m KICK TOM 0.3
+preset Crane Song
+bpm 120
+row X...X...X..X..X.
+row ....x.......x...
+row ................
+row x..x..x..x..x..x
+row ................
+row ..x.....x.......
+row ................
+row x.....x.....x...
+g drive 0.8
+g kompost 0.45
+g recover 3
+g feed 0.3
+g ghost 0.6
+g spur 0.03
+g myzel 0.7
+g myzelDiv 4
+g master 0.352
+v BELL pitch -9
+v BELL scan 0.5
+v BELL decay 2.2
+v BELL level 0.4
+v HAT density 60
+v HAT grain 4
+v HAT spray 0.7
+v HAT level 0.4
+v KICK decay 0.4
+v KICK bite 1.4
+v KICK tone -0.1
+v SNARE scan 0.4
+v SNARE grain 50
+v SNARE spray 0.4
+v WOOD pitch -9
+v WOOD scan 0.4
+v WOOD grain 70
+v WOOD level 0.75
+m WOOD BELL 0.3
+m KICK TOM 0.3
+preset Bad Sector
+bpm 118
+row x..x...x.x....x.
+row ....x..x....x...
+row ..........x.....
+row xxx.x.xxx.xx.x.x
+row ................
+row ..x.....x..x
+row x..x.x..x..x.x
+row x......x....
+g tfOn 1
+g tfWarp 0.6
+g tfStutter 0.6
+g tfShuffle 0.45
+g tfFray 0.7
+g feed 0.35
+g ghost 0.6
+g myzel 0.5
+g myzelDiv 0
+g master 0.567
+v BELL pitch -11
+v BELL decay 0.4
+v BELL grain 7
+v BELL level 0.38
+v HAT grain 4
+v HAT density 500
+v HAT level 0.42
+v KICK decay 0.3
+v SNARE grain 9
+v SNARE scan 1.6
+v WOOD pitch 9
+v WOOD grain 5
+v WOOD level 0.45
+m HAT WOOD 0.4
+m SNARE BELL 0.35
+preset Packet Loss
+bpm 132
+row X.....x....x..
+row ....x....x.....
+row ................
+row x.xx.x.xxx.x.xx
+row ......x
+row ................
+row x.x..x.x..x
+row ................
+g tfOn 1
+g tfWarp 0.8
+g tfStutter 0.6
+g tfShuffle 0.45
+g tfFray 0.7
+g feed 0.35
+g ghost 0.6
+g myzel 0.5
+g myzelDiv 0
+g master 0.669
+v BELL pitch -11
+v BELL decay 0.4
+v BELL grain 7
+v BELL level 0.38
+v HAT grain 4
+v HAT density 500
+v HAT level 0.42
+v KICK decay 0.3
+v SNARE grain 9
+v SNARE scan 1.6
+v WOOD pitch 9
+v WOOD grain 5
+v WOOD level 0.45
+m HAT WOOD 0.4
+m SNARE BELL 0.35
+preset Ant Colony
+bpm 140
+row x.......x.......
+row ............x...
+row ................
+row xxxxxxxxxxxxxxxx
+row ................
+row ................
+row x.xx.xx.x.xx.
+row x..x.x...x.
+g tfOn 1
+g tfWarp 0.6
+g tfStutter 0.6
+g tfShuffle 0.45
+g tfFray 0.7
+g feed 0.7
+g ghost 0.6
+g myzel 0.5
+g myzelDiv 0
+g master 0.868
+v BELL pitch -11
+v BELL decay 0.4
+v BELL grain 7
+v BELL level 0.38
+v HAT grain 4
+v HAT density 500
+v HAT level 0.42
+v HAT decay 0.04
+v KICK decay 0.3
+v SNARE grain 9
+v SNARE scan 1.6
+v WOOD pitch 16
+v WOOD grain 5
+v WOOD level 0.45
+v WOOD decay 0.05
+m HAT WOOD 0.4
+m SNARE BELL 0.35
+preset Sand Clock
+bpm 104
+row X...........x...
+row ................
+row ........x.......
+row x...x...x...x...
+row ................
+row ...x.......
+row ................
+row x..............
+g tfOn 0
+g tfWarp 0.6
+g tfStutter 0.6
+g tfShuffle 0.45
+g tfFray 0.7
+g feed 0.85
+g ghost 0.85
+g myzel 0.5
+g myzelDiv 0
+g master 0.617
+v BELL pitch -11
+v BELL decay 0.4
+v BELL grain 7
+v BELL level 0.38
+v HAT grain 4
+v HAT density 500
+v HAT level 0.42
+v KICK decay 0.3
+v SNARE grain 9
+v SNARE scan 1.6
+v WOOD pitch 9
+v WOOD grain 5
+v WOOD level 0.45
+m HAT WOOD 0.4
+m SNARE BELL 0.35
+preset Skipping Disc
+bpm 124
+row X...X...X...X...
+row ....x.......x...
+row ................
+row x.x.x.x.x.x.x
+row ................
+row ................
+row ..x..x..x..x..
+row x........x
+g tfOn 1
+g tfWarp 0.2
+g tfStutter 0.9
+g tfShuffle 0.45
+g tfFray 0.7
+g feed 0.35
+g ghost 0.6
+g myzel 0.5
+g myzelDiv 0
+g master 0.579
+v BELL pitch -11
+v BELL decay 0.4
+v BELL grain 7
+v BELL level 0.38
+v HAT grain 4
+v HAT density 500
+v HAT level 0.42
+v KICK decay 0.3
+v SNARE grain 9
+v SNARE scan 1.6
+v WOOD pitch 9
+v WOOD grain 5
+v WOOD level 0.45
+m HAT WOOD 0.4
+m SNARE BELL 0.35
+preset Crossed Wires
+bpm 128
+row x..x..x..x..x
+row ....X.......X...
+row ................
+row xx.xx.xx.xx.xx
+row .......x
+row x....x....x....
+row ................
+row ..x....x...
+g tfOn 1
+g tfWarp 0.6
+g tfStutter 0.6
+g tfShuffle 0.45
+g tfFray 0.7
+g feed 0.35
+g ghost 0.6
+g myzel 0.9
+g myzelDiv 0
+g master 0.598
+v BELL pitch -11
+v BELL decay 0.4
+v BELL grain 7
+v BELL level 0.38
+v HAT grain 4
+v HAT density 500
+v HAT level 0.42
+v KICK decay 0.3
+v SNARE grain 9
+v SNARE scan 1.6
+v TOM pitch 8
+v TOM decay 0.15
+v WOOD pitch 9
+v WOOD grain 5
+v WOOD level 0.45
+m HAT WOOD 0.4
+m SNARE BELL 0.35
+preset Lake at Six
+bpm 84
+row x...............
+row ................
+row ................
+row ....x.......x...
+row ................
+row ................
+row ..........x.....
+row x.......
+g kompost 0.7
+g recover 6
+g feed 0.4
+g ghost 0.7
+g myzel 0.75
+g myzelDiv 4
+g drive 0.05
+g master 0.17
+v BELL pitch -7
+v BELL decay 3
+v BELL spray 0.5
+v BELL scan 0.3
+v BELL level 0.42
+v HAT density 40
+v HAT decay 0.5
+v HAT spray 0.8
+v HAT grain 20
+v HAT level 0.3
+v KICK pitch -7
+v KICK decay 1.2
+v KICK bite 0.3
+v KICK tone -0.4
+v KICK level 0.7
+v TOM decay 1.6
+v TOM spray 0.4
+v TOM scan 0.4
+v TOM level 0.5
+v WOOD decay 0.6
+v WOOD spray 0.5
+v WOOD level 0.4
+m KICK BELL 0.4
+m BELL WOOD 0.4
+m WOOD HAT 0.4
+m TOM BELL 0.3
+preset Moss Clock
+bpm 90
+row x.......x.......
+row ................
+row ................
+row x...x...x...x...
+row ................
+row ................
+row x.....x....
+row ............x...
+g kompost 0.7
+g recover 6
+g feed 0.4
+g ghost 0.7
+g myzel 0.75
+g myzelDiv 4
+g drive 0.05
+g master 0.17
+v BELL pitch -7
+v BELL decay 3
+v BELL spray 0.5
+v BELL scan 0.3
+v BELL level 0.42
+v HAT density 40
+v HAT decay 0.5
+v HAT spray 0.8
+v HAT grain 20
+v HAT level 0.3
+v KICK pitch -7
+v KICK decay 1.2
+v KICK bite 0.3
+v KICK tone -0.4
+v KICK level 0.7
+v TOM decay 1.6
+v TOM spray 0.4
+v TOM scan 0.4
+v TOM level 0.5
+v WOOD decay 0.6
+v WOOD spray 0.5
+v WOOD level 0.4
+m KICK BELL 0.4
+m BELL WOOD 0.4
+m WOOD HAT 0.4
+m TOM BELL 0.3
+preset Salt Boats
+bpm 76
+row x.........x.....
+row ................
+row ................
+row ................
+row ......x.........
+row ...x.......
+row x....
+row ................
+g kompost 0.7
+g recover 6
+g feed 0.4
+g ghost 0.7
+g myzel 0.75
+g myzelDiv 4
+g drive 0.05
+g master 0.142
+v BELL pitch -7
+v BELL decay 3
+v BELL spray 0.5
+v BELL scan 0.3
+v BELL level 0.42
+v HAT density 40
+v HAT decay 0.5
+v HAT spray 0.8
+v HAT grain 20
+v HAT level 0.3
+v KICK pitch -7
+v KICK decay 1.2
+v KICK bite 0.3
+v KICK tone -0.4
+v KICK level 0.7
+v OPEN decay 2
+v OPEN scan 0.2
+v OPEN spray 0.6
+v OPEN level 0.35
+v TOM decay 1.6
+v TOM spray 0.4
+v TOM scan 0.4
+v TOM level 0.5
+v WOOD decay 0.6
+v WOOD spray 0.5
+v WOOD level 0.4
+m KICK BELL 0.4
+m BELL WOOD 0.4
+m WOOD HAT 0.4
+m TOM BELL 0.3
+preset Cave Breath
+bpm 70
+row x...............
+row ................
+row ........x.......
+row ................
+row ................
+row x.............
+row ................
+row ....x......
+g kompost 0.9
+g recover 6
+g feed 0.4
+g ghost 0.7
+g myzel 0.75
+g myzelDiv 4
+g drive 0.05
+g master 0.142
+v BELL pitch -7
+v BELL decay 3
+v BELL spray 0.5
+v BELL scan 0.3
+v BELL level 0.42
+v CLAP decay 2.4
+v CLAP spray 0.8
+v CLAP scan 0.2
+v CLAP level 0.4
+v HAT density 40
+v HAT decay 0.5
+v HAT spray 0.8
+v HAT grain 20
+v HAT level 0.3
+v KICK pitch -7
+v KICK decay 1.2
+v KICK bite 0.3
+v KICK tone -0.4
+v KICK level 0.7
+v TOM decay 1.6
+v TOM spray 0.4
+v TOM scan 0.4
+v TOM level 0.5
+v WOOD decay 0.6
+v WOOD spray 0.5
+v WOOD level 0.4
+m KICK BELL 0.4
+m BELL WOOD 0.4
+m WOOD HAT 0.4
+m TOM BELL 0.3
+preset Fern
+bpm 96
+row x.....x.........
+row ................
+row ................
+row x..x..x..x..x
+row ................
+row ................
+row ...x....x
+row x............
+g kompost 0.7
+g recover 6
+g feed 0.4
+g ghost 0.7
+g myzel 0.75
+g myzelDiv 4
+g drive 0.05
+g master 0.14
+v BELL pitch 5
+v BELL decay 3
+v BELL spray 0.5
+v BELL scan 0.3
+v BELL level 0.42
+v HAT density 40
+v HAT decay 0.5
+v HAT spray 0.8
+v HAT grain 20
+v HAT level 0.3
+v KICK pitch -7
+v KICK decay 1.2
+v KICK bite 0.3
+v KICK tone -0.4
+v KICK level 0.7
+v TOM decay 1.6
+v TOM spray 0.4
+v TOM scan 0.4
+v TOM level 0.5
+v WOOD decay 0.6
+v WOOD spray 0.5
+v WOOD level 0.4
+m KICK BELL 0.4
+m BELL WOOD 0.4
+m WOOD HAT 0.4
+m TOM BELL 0.3
+preset First Snow
+bpm 88
+row ................
+row ................
+row ................
+row x.....x.....x...
+row ................
+row x...............
+row .....x.....
+row x....x....
+g kompost 0.7
+g recover 6
+g feed 0.6
+g ghost 0.7
+g myzel 0.75
+g myzelDiv 4
+g drive 0.05
+g master 0.143
+v BELL pitch 12
+v BELL decay 3
+v BELL spray 0.5
+v BELL scan 0.3
+v BELL level 0.32
+v HAT density 40
+v HAT decay 0.5
+v HAT spray 0.8
+v HAT grain 20
+v HAT level 0.3
+v KICK pitch -7
+v KICK decay 1.2
+v KICK bite 0.3
+v KICK tone -0.4
+v KICK level 0.7
+v TOM decay 1.6
+v TOM spray 0.4
+v TOM scan 0.4
+v TOM level 0.5
+v WOOD decay 0.6
+v WOOD spray 0.5
+v WOOD level 0.4
+m KICK BELL 0.4
+m BELL WOOD 0.4
+m WOOD HAT 0.4
+m TOM BELL 0.3
+preset Eight Hands
+bpm 112
+row X.....x...x.....
+row ................
+row ................
+row x.x.x.x.x.x.x.x.
+row ................
+row x..x..x..x..x.x.
+row x.xx.xx.x.xx
+row x..x.x
+g feed 0.3
+g ghost 0.55
+g myzel 0.65
+g swing 0.1
+g master 0.344
+v BELL decay 0.4
+v BELL level 0.45
+v HAT level 0.35
+v KICK decay 0.4
+v TOM decay 0.35
+v TOM level 0.8
+v WOOD level 0.7
+m TOM WOOD 0.4
+m WOOD BELL 0.3
+m KICK TOM 0.3
+preset Market Day
+bpm 124
+row X...X...X...X...
+row ................
+row ....x.......x...
+row ................
+row ..x...x...x...x.
+row ..xx..x...xx..x.
+row x..x..x...x.x...
+row ................
+g feed 0.3
+g ghost 0.55
+g myzel 0.65
+g swing 0.1
+g master 0.464
+v BELL decay 0.4
+v BELL level 0.45
+v HAT level 0.35
+v KICK decay 0.4
+v TOM decay 0.35
+v TOM level 0.8
+v TOM pitch 3
+v WOOD level 0.7
+m TOM WOOD 0.4
+m WOOD BELL 0.3
+m KICK TOM 0.3
+preset Dry Riverbed
+bpm 102
+row X.......x..x....
+row ................
+row ................
+row x.x.x.x.x.x.x.x
+row ................
+row x..x....x.x.
+row xx.x.xx.x.x.xx
+row ................
+g feed 0.3
+g ghost 0.55
+g myzel 0.65
+g swing 0.1
+g recover 3
+g master 0.528
+v BELL decay 0.4
+v BELL level 0.45
+v HAT level 0.35
+v KICK decay 0.4
+v TOM decay 0.35
+v TOM level 0.8
+v TOM pitch -5
+v TOM wear 0.6
+v WOOD level 0.7
+v WOOD wear 0.6
+m TOM WOOD 0.4
+m WOOD BELL 0.3
+m KICK TOM 0.3
+preset Goat Bells
+bpm 116
+row X.....x.........
+row ................
+row ................
+row ..x...x...x...x.
+row ................
+row x.....x..x
+row ................
+row x.x..x.xx.x
+g feed 0.3
+g ghost 0.55
+g myzel 0.65
+g swing 0.1
+g master 0.549
+v BELL decay 0.7
+v BELL level 0.5
+v BELL pitch 5
+v HAT level 0.35
+v KICK decay 0.4
+v TOM decay 0.35
+v TOM level 0.8
+v WOOD level 0.7
+m TOM WOOD 0.4
+m WOOD BELL 0.3
+m KICK TOM 0.3
+preset Seven Steps
+bpm 120
+row X...x..
+row ....x..x......
+row ................
+row x.x.xx.
+row ................
+row ..x...x
+row x..x.x.
+row ................
+g feed 0.3
+g ghost 0.55
+g myzel 0.65
+g swing 0
+g master 0.482
+v BELL decay 0.4
+v BELL level 0.45
+v HAT level 0.35
+v KICK decay 0.4
+v TOM decay 0.35
+v TOM level 0.8
+v WOOD level 0.7
+m TOM WOOD 0.4
+m WOOD BELL 0.3
+m KICK TOM 0.3
+preset Hollow Log
+bpm 132
+row X..x..x.x..x..x.
+row ................
+row ................
+row ................
+row ......x.......x.
+row x.....x...
+row x.xx.x.x.xx
+row ............x...
+g feed 0.3
+g ghost 0.55
+g myzel 0.65
+g swing 0.1
+g master 0.502
+v BELL decay 0.4
+v BELL level 0.45
+v HAT level 0.35
+v KICK decay 0.4
+v TOM decay 0.35
+v TOM level 0.8
+v TOM pitch -8
+v WOOD level 0.7
+v WOOD pitch -10
+v WOOD decay 0.3
+m TOM WOOD 0.4
+m WOOD BELL 0.3
+m KICK TOM 0.3
